@@ -2,8 +2,6 @@
 
 A Multi-Layer Perceptron (MLP) neural network that predicts whether a banknote is **authentic** or **inauthentic**, with a Streamlit app where users enter new values and see the prediction and class probabilities.
 
-**Group:** [Group number]
-**Members:** [Name 1], [Name 2], [Name 3], [Name 4]
 
 ## Dataset
 
@@ -12,7 +10,6 @@ UCI Machine Learning Repository: [Banknote Authentication](https://archive.ics.u
 - 1,372 instances (1,348 after removing 24 duplicates)
 - 4 numerical features extracted from banknote images: variance, skewness, curtosis, entropy
 - 2 classes (assumed: 0 = authentic, 1 = inauthentic)
-- This is feature data, not an image-scanning application.
 
 ## Project files
 
